@@ -1,0 +1,7 @@
+<library path="fake_diff_drive_hardware">
+  <class name="my_robot_practice/FakeDiffDriveHardware"
+         type="my_robot_practice::FakeDiffDriveHardware"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>Fake diff-drive hardware: state velocity = command velocity, position integrates it.</description>
+  </class>
+</library>

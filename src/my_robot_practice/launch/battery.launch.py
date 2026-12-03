@@ -11,6 +11,7 @@ def generate_launch_description():
         name='battery_node',
     )
 
+
     # TODO: battery_monitor కి ఇలాగే ఇంకో Node రాయండి
     battery_monitor = Node(
         package='my_robot_practice',

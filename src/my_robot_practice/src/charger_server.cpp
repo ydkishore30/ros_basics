@@ -40,6 +40,7 @@ private:
             RCLCPP_WARN(get_logger(), "Busy charging, rejecting new goal");
             return rclcpp_action::GoalResponse::REJECT;
         }
+        
         if (goal->target_percentage <= current_ || goal->target_percentage > 100) {
             RCLCPP_WARN(get_logger(), "Invalid target percentage: %d", goal->target_percentage);
             return rclcpp_action::GoalResponse::REJECT;
